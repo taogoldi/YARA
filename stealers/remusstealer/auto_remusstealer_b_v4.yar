@@ -17,7 +17,7 @@ rule AUTO_remusstealer_b_v4 {
       validation_other_family_hits = 0
       validation_heldout_hits = "3 of 60"
       live_precision = "1.00 over 1 matches"
-      live_measured = "2026-11-29"
+      live_measured = "2026-11-30"
       hash1 = "c2d8487209abb5138a891f2fe562567d9dfcde2b6adbde8b1e295b3cb4b909f6"
       hash2 = "0148cf4d87a467dc69577d9fae6f909a24275ad44b3301de382ce073d1c69b34"
       hash3 = "7a705f5b3959b9f56223cf93e68b1b0422959b7f9ca2e94ef0c30c8a050f793b"
