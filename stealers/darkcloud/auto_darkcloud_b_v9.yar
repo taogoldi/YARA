@@ -16,8 +16,8 @@ rule AUTO_darkcloud_b_v9 {
       validation_other_families = 283
       validation_other_family_hits = 0
       validation_heldout_hits = "2 of 60"
-      live_precision = "1.00 over 8 matches"
-      live_measured = "2026-12-04"
+      live_precision = "1.00 over 19 matches"
+      live_measured = "2026-12-05"
       hash1 = "1b35bafd299d1fa33200822bf439c23afda331bda95fe57de916370bb99efe7a"
       hash2 = "297dc82be0b18123280967f224ce6ca4843b22e3b1bed07eb82cde8f78cdadef"
       hash3 = "4cfffae6cdd242838185f34113b65421a41ee3fcc726b8fa63c05d607164af4c"
