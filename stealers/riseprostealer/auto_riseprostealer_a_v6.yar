@@ -16,6 +16,8 @@ rule AUTO_riseprostealer_a_v6 {
       validation_other_families = 283
       validation_other_family_hits = 0
       validation_heldout_hits = "11 of 60"
+      live_precision = "1.00 over 1 matches"
+      live_measured = "2026-12-09"
       hash1 = "2b236b0c36b74b0cfbfccc76924624643d60c74720679b4aaa3799009b781c84"
       hash2 = "5840268ab4f52d9b832dc9594f3453c94c28688d2a8575d0953f02147b36f5b1"
       hash3 = "8c1ff6485f7dc0476b01f69f7cb797c0dc844efe54694ba2fe6d8a2b7c94203c"
