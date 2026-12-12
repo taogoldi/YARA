@@ -16,6 +16,8 @@ rule AUTO_redlinestealer_a_v11 {
       validation_other_families = 275
       validation_other_family_hits = 0
       validation_heldout_hits = "24 of 60"
+      live_precision = "1.00 over 2 matches"
+      live_measured = "2026-12-11"
       hash1 = "fd07772252a3ab63c44f6031b35126cd06f8fdc1e1f6efb9bacc0d6b7a89bd2a"
       hash2 = "f358bff386209d025b38debc10a1a5297ac981099eb2f724e14fd1dbbc1c97be"
       hash3 = "4a5a06285aa0ca763229078bfd26a081ed8c41c90b4808155797dcbabbed4188"
