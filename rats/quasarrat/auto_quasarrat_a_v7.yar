@@ -16,8 +16,8 @@ rule AUTO_quasarrat_a_v7 {
       validation_other_families = 265
       validation_other_family_hits = 0
       validation_heldout_hits = "13 of 60"
-      live_precision = "0.97 over 1559 matches"
-      live_measured = "2026-12-10"
+      live_precision = "0.97 over 1594 matches"
+      live_measured = "2026-12-11"
       hash1 = "40c6d95876d7a085020471145c41cd5a16090625919d5de147334a52d24a6f1b"
       hash2 = "dc888fde7a82dbe22dde6b434f98eb44fe1fbec5f86f49a928a4f09844168ba2"
       hash3 = "a6d80c48e2d6616f9731dde9b60ece9ebc733e86e0879a6f193b9b63ad4177b8"
