@@ -15,8 +15,8 @@ rule AUTO_funstealer_a_v1 {
       validation_other_families = 239
       validation_other_family_hits = 0
       validation_heldout_hits = "3 of 60"
-      live_precision = "1.00 over 3 matches"
-      live_measured = "2026-12-17"
+      live_precision = "1.00 over 9 matches"
+      live_measured = "2026-12-19"
       hash1 = "58032a8d42487c94a2cd308681f3f01bbc4775be5b2969a4b771908165bbc27d"
       hash2 = "74566f98efd90880e241760ae8617e16071d65ccf3ccae3cdb693b9d9f11206b"
       hash3 = "f65b13bbd1eaf33d37aeb6bfb026a49733b168c271ca00b185f5a0b16253fd29"
