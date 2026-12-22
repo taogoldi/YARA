@@ -17,8 +17,8 @@ rule AUTO_rhadamanthys_sc_a_v6
       validation_other_families = 72
       validation_other_family_hits = 0
       validation_heldout_hits = "7 of 60"
-      live_precision = "1.00 over 8 matches"
-      live_measured = "2026-12-17"
+      live_precision = "1.00 over 9 matches"
+      live_measured = "2026-12-21"
       hash1 = "f29358b540c0d8498815dd0e36940beaafcedbae9767fcf86df2dba4b7d3240c"
       hash2 = "b8a67e45f553b880211463d56679b7361e44a20046bf1e5428e2a9a5f7ddd822"
       hash3 = "981e8eff682e6a1c61abce7cea97c2d79112f60539b958ac538c7943a7299b61"
