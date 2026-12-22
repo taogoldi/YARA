@@ -16,8 +16,8 @@ rule AUTO_agenttesla_a_v16 {
       validation_other_families = 235
       validation_other_family_hits = 0
       validation_heldout_hits = "28 of 60"
-      live_precision = "1.00 over 2526 matches"
-      live_measured = "2026-12-21"
+      live_precision = "1.00 over 2858 matches"
+      live_measured = "2026-12-22"
       hash1 = "cc0c12c6e4618686b667e6a529f6e18e2483f4b8916a7e5c53d4be02d83d6d4b"
       hash2 = "5a0b26244ce0f3fb50fc71114dce70fff683adccdbb748902ed2ab158511ae46"
       hash3 = "28b4a729875c14b7b391f24156abda87b64c8fac2264a694436cb2952205d144"
