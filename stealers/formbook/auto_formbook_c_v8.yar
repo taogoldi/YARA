@@ -16,6 +16,8 @@ rule AUTO_formbook_c_v8 {
       validation_other_families = 377
       validation_other_family_hits = 0
       validation_heldout_hits = "4 of 60"
+      live_precision = "1.00 over 19 matches"
+      live_measured = "2026-12-21"
       hash1 = "9d9daf97b0d7654a729fff5f5cd8a8e85afee669f2bfe84022d74fc435c6046e"
       hash2 = "36f716b8c68f3c3e9addb52524eb3398046ab82dfe70939b4e8b9d2b70285af2"
       hash3 = "55bb1768ab26a31ebf5d19a43d2d5dbe0a88f7dbdca77b4d8fedcb26289cd6f4"
