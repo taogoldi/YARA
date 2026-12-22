@@ -16,6 +16,8 @@ rule AUTO_loki_a_v2 {
       validation_other_families = 241
       validation_other_family_hits = 0
       validation_heldout_hits = "16 of 60"
+      live_precision = "1.00 over 62 matches"
+      live_measured = "2026-12-21"
       hash1 = "dedd7ade07041dc5d735caf48fc335a6e949b20c1c3435c5a7b5781e1ee58f32"
       hash2 = "bf25e58bbb57aa84f1b95cca9748c1ab5405399f72b150352739e70edffe4968"
       hash3 = "9b3794247359e2ffe2c3e4f6e475fca7c3e41cb0e6ace0094ea7e251d9039765"
