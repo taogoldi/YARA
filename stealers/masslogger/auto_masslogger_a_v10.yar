@@ -16,6 +16,8 @@ rule AUTO_masslogger_a_v10 {
       validation_other_families = 251
       validation_other_family_hits = 0
       validation_heldout_hits = "12 of 60"
+      live_precision = "0.86 over 7 matches"
+      live_measured = "2026-12-31"
       hash1 = "6dbee166e1e47be832d4b391c462f4dc05a92e74ae0991105fdbefcebc80a05f"
       hash2 = "234c952fb4dbb6f86ad0986da9a9891de89c386da7108902f264817338f83a19"
       hash3 = "738960f50ebb273d052f60f266fe51cbc980b722dac6028672da1bc083368ffe"
