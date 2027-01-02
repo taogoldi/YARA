@@ -16,6 +16,8 @@ rule AUTO_avemariarat_a_v5 {
       validation_other_families = 282
       validation_other_family_hits = 0
       validation_heldout_hits = "4 of 60"
+      live_precision = "1.00 over 3 matches"
+      live_measured = "2027-01-01"
       hash1 = "885e1d1c1908b6ea364f1754eb8417fec89270c9ef9c9d45222f0fb6bcea5605"
       hash2 = "bd9685ae1dd6938d43cca6f2b897c9083f006243b673891da76b01c9298a3d98"
       hash3 = "cda60055e8ef29779e34f62cf25b1b8ebb037141c9d81451794b20c04bbcc05a"
